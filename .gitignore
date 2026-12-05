@@ -1,0 +1,35 @@
+# Local-only files for this Android hardening guide.
+# Markdown in the repo (including session-logs/) is documentation and stays tracked.
+
+# Secrets and credentials
+.env*
+*.key
+*.pem
+*.keystore
+*.jks
+
+# adb host keys have no extension, so *.key does not match them.
+adbkey
+adbkey.pub
+
+# adb backup archives (`adb backup`)
+*.ab
+
+# adb logcat dumps. Session write-ups are Markdown under session-logs/.
+logcat*.txt
+logcat*.log
+*.logcat
+*-logcat.txt
+*-logcat.log
+
+# macOS Finder metadata
+.DS_Store
+
+# Editor directories and scratch files
+.idea/
+*.iml
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
